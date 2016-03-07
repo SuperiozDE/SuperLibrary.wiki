@@ -1,5 +1,6 @@
-Welcome to the SuperLibrary wiki!
-This page is for those, who want to use newer versions of the library. There are three different library parts.
+## Installation
+
+Welcome to the SuperLibrary wiki! This page is for those, who want to use newer versions of the library. There are three different library parts.
 Add following code to your pom.xml to use them:
 
 **Repository**
@@ -36,3 +37,24 @@ For Java:
   <version>1.0.0</version>
 </dependency>
 ```
+
+## Initialisation
+
+Now you can start using them. If you use the Bukkit Library you have to initialise it in your onEnable method like this:
+```
+@Override
+public void onEnable(){
+  BukkitLibrary.initFor(this);
+
+  // Only if you want to use protocol (packet) things
+  BukkitLibrary.initProtocol();
+}
+```
+If you want to use the Bungeecord part of the library, start like this:
+```
+@Override
+public void onEnable() {
+  BungeeLibrary.initFor(this);
+}
+```
+
