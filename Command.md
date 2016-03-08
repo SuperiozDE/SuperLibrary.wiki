@@ -93,4 +93,4 @@ public class TestTabCompleter extends BukkitTabCompleter {
 
 }
 ```
-Now the command is finished. You can handle all registered command with the `CommandHandler` class. If you want to get every command, use `List<CommandWrapper> list = CommandHandler.getCommands();`.
+Now the command is finished. You can handle all registered command with the `CommandHandler` class. If you want to get every command, use `List<CommandWrapper> list = CommandHandler.getCommands();`. This system works for bungeecord as well but the tabcompleter.
