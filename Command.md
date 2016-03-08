@@ -72,7 +72,7 @@ catch(CommandRegisterException e){
   e.printStackTrace();
 }
 ```
-Last thing to say, there's a thing in bukkit called `TabCompleter`, which you can add to your command as well. Just add `tabCompleter = YourTabCompleterClass.class` to your command annotation. The tab completer class is a class which extends `BukkitTabCompleter. Example:
+Last thing to say, there's a thing in bukkit called `TabCompleter`, which you can add to your command as well. Just add `tabCompleter = YourTabCompleterClass.class` to your command annotation. The tab completer class is a class which extends `BukkitTabCompleter`. Example:
 ```Java
 public class TestTabCompleter extends BukkitTabCompleter {
 
