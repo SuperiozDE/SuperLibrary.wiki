@@ -1,5 +1,5 @@
 ## Creation
-Because the bukkit system of creating commands is really clumsy I created a new one (I know bungeecord's isn't). It works simply with annotations. I think an example says more than thousand words. Code:
+Because the bukkit system of creating commands is really clumsy I created a new one (I know bungeecords' isn't). It works simply with annotations. I think an example says more than thousand words. Code:
 ```Java
 @Command(label = "command", // Should be clear
          aliases = {"cmd", "simplycommand"}, // Should be clear
