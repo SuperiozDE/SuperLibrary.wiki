@@ -5,7 +5,7 @@ Add following code to your pom.xml to use them:
 
 **Repository**
 
-```
+```XML
 <repository>
   <id>superiozde-repo</id>
   <url>http://www.superioz.de/private/repository/public/</url>
@@ -14,7 +14,7 @@ Add following code to your pom.xml to use them:
 **Dependency**
 
 For Bukkit/Spigot:
-```
+```XML
 <dependency>
   <groupId>de.superioz.library</groupId>
   <artifactId>SBukkitLibrary</artifactId>
@@ -22,7 +22,7 @@ For Bukkit/Spigot:
 </dependency>
 ```
 For Bungeecord:
-```
+```XML
 <dependency>
   <groupId>de.superioz.library</groupId>
   <artifactId>SBungeeLibrary</artifactId>
@@ -30,7 +30,7 @@ For Bungeecord:
 </dependency>
 ```
 For Java:
-```
+```XML
 <dependency>
   <groupId>de.superioz.library</groupId>
   <artifactId>SJavaLibrary</artifactId>
@@ -41,7 +41,7 @@ For Java:
 ## Initialisation
 
 Now you can start using them. If you use the Bukkit Library you have to initialise it in your onEnable method like this:
-```
+```Java
 @Override
 public void onEnable(){
   BukkitLibrary.initFor(this);
@@ -51,7 +51,7 @@ public void onEnable(){
 }
 ```
 If you want to use the Bungeecord part of the library, start like this:
-```
+```Java
 @Override
 public void onEnable() {
   BungeeLibrary.initFor(this);
