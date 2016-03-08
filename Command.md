@@ -58,7 +58,7 @@ public void subCommandMethod3(CommandContext context){
   // Code here
 }
 ```
----
+***
 ## Registration and Tabcompleter
 Now you have to register the command (and maybe the subcommands). Simply use this in your onEnable method:
 ```Java
